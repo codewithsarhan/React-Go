@@ -13,14 +13,18 @@ function App() {
 
   let addNum = () => {
 
-    counter = counter + 1;
-    paskyCounter(counter)
+    
+    
+    paskyCounter(prevCounter => prevCounter + 1)
+    paskyCounter(prevCounter => prevCounter + 1)
+    paskyCounter(prevCounter => prevCounter + 1)
+    paskyCounter(prevCounter => prevCounter + 1)
 
   }
 
   let subNum = () => {
 
-    counter = counter - 1;
+    
     paskyCounter(counter)
 
   }
